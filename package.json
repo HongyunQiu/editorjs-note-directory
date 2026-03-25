@@ -1,0 +1,20 @@
+{
+  "name": "@editorjs/note-directory",
+  "version": "0.1.0",
+  "description": "QNotes note directory block tool for Editor.js",
+  "license": "MIT",
+  "main": "./dist/noteDirectory.umd.js",
+  "module": "./dist/noteDirectory.mjs",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^4.5.0",
+    "vite-plugin-css-injected-by-js": "^3.3.0"
+  }
+}
