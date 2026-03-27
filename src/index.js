@@ -274,14 +274,11 @@ class NoteDirectoryTool {
   }
 
   save() {
-    const noteId = this.getEffectiveNoteId();
-    const noteTitle = this.getEffectiveTitle();
-    this.data.noteId = Number.isFinite(noteId) && noteId > 0 ? noteId : null;
-    this.data.noteTitle = noteTitle || '';
-    return {
-      noteId: this.data.noteId,
-      noteTitle: this.data.noteTitle
-    };
+    // This block is runtime-only. Persisting current note metadata would
+    // immediately diverge from the originally loaded block payload and make
+    // the host think the document changed without user edits.
+    this.data = {};
+    return {};
   }
 }
 
